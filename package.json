@@ -5,7 +5,7 @@
   "main": "package.json",
   "license": "UNLICENSED",
   "scripts": {
-    "dev": "sanity dev",
+    "dev": "sanity dev --port 3101",
     "start": "sanity start",
     "build": "sanity build",
     "deploy": "sanity deploy",
@@ -15,11 +15,22 @@
     "sanity"
   ],
   "dependencies": {
-    "@sanity/vision": "^3.95.0",
+    "@codemirror/lang-html": "^6.4.11",
+    "@codemirror/state": "^6.7.0",
+    "@codemirror/view": "^6.43.4",
+    "@sanity/vision": "^4.22.0",
+    "@tinymce/tinymce-react": "^6.3.0",
+    "codemirror": "^6.0.2",
+    "js-beautify": "^1.15.4",
+    "moment": "^2.30.1",
     "react": "^19.1",
     "react-dom": "^19.1",
-    "sanity": "^3.95.0",
-    "styled-components": "^6.1.18"
+    "sanity": "^4.22.0",
+    "sanity-plugin-bulk-actions-table": "^1.0.4",
+    "sanity-plugin-iframe-pane": "^3.2.1",
+    "sanity-plugin-mux-input": "^3.0.5",
+    "styled-components": "^6.1.18",
+    "tinymce": "^8.6.0"
   },
   "devDependencies": {
     "@sanity/eslint-config-studio": "^5.0.2",
