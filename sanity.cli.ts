@@ -8,6 +8,6 @@ export default defineCliConfig({
   studioHost: 'stagg-hill-golf-course',
   deployment: {
     appId: 'j44g86u5nhghb6iev3yxjrp2',
+    autoUpdates: true,
   },
-  autoUpdates: true,
 })
