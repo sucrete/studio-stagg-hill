@@ -19,6 +19,7 @@ export default defineConfig({
   title: 'Stagg Hill Golf Club',
   projectId: 'orv2fvsx',
   dataset: 'production',
+  auth: {loginMethod: 'token'},
   plugins: isDev
     ? [
         structureTool({
